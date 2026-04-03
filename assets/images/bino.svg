@@ -1,0 +1,22 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4d6d"/>
+      <stop offset="100%" stop-color="#ff8fab"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Telescope body -->
+  <rect x="20" y="30" width="35" height="12" rx="3" fill="url(#grad1)" transform="rotate(-25 20 30)"/>
+
+  <!-- Lens -->
+  <circle cx="55" cy="35" r="6" fill="#ffccd5"/>
+
+  <!-- Stand -->
+  <line x1="30" y1="45" x2="22" y2="65" stroke="#ff4d6d" stroke-width="3"/>
+  <line x1="30" y1="45" x2="38" y2="65" stroke="#ff4d6d" stroke-width="3"/>
+
+  <!-- Stars -->
+  <circle cx="65" cy="20" r="2" fill="#ff4d6d"/>
+  <circle cx="70" cy="28" r="2" fill="#ff4d6d"/>
+</svg>

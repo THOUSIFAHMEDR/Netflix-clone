@@ -1,0 +1,15 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Back profile -->
+  <rect x="15" y="20" width="30" height="30" rx="6" fill="#ffccd5"/>
+  <circle cx="25" cy="32" r="3" fill="#333"/>
+  <circle cx="35" cy="32" r="3" fill="#333"/>
+  <path d="M24 40 Q30 45 36 40" stroke="#333" stroke-width="2" fill="none"/>
+
+  <!-- Front profile -->
+  <rect x="35" y="35" width="30" height="30" rx="6" fill="#ff4d6d"/>
+  <circle cx="45" cy="47" r="3" fill="#fff"/>
+  <circle cx="55" cy="47" r="3" fill="#fff"/>
+  <path d="M44 55 Q50 60 56 55" stroke="#fff" stroke-width="2" fill="none"/>
+
+</svg>
